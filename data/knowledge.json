@@ -1,22 +1,114 @@
 {
   "wheat": {
     "keywords": ["wheat", "गहू", "गेहूं"],
-    "mr": "🌾 गव्हासाठी नत्र (N), स्फुरद (P) आणि पालाश (K) युक्त खत वापरण्याची शिफारस केली जाते.",
-    "hi": "🌾 गेहूं के लिए नाइट्रोजन, फास्फोरस और पोटाश युक्त उर्वरक उपयोग करें।",
-    "en": "🌾 Wheat is recommended to use NPK fertilizer."
+    "mr": "🌾 गहू हे रब्बी हंगामातील प्रमुख पीक आहे. ऑक्टोबर ते नोव्हेंबरमध्ये पेरणी करावी. चांगल्या उत्पादनासाठी NPK खतांचा संतुलित वापर करावा. नियमित सिंचन आणि तण नियंत्रण आवश्यक आहे.",
+    "hi": "🌾 गेहूं रबी मौसम की मुख्य फसल है। इसकी बुवाई अक्टूबर से नवंबर में की जाती है। अच्छी उपज के लिए संतुलित NPK उर्वरक और समय पर सिंचाई आवश्यक है।",
+    "en": "🌾 Wheat is a major rabi crop. It is sown from October to November. Use balanced NPK fertilizer, provide regular irrigation, and control weeds for better yield."
   },
 
   "rice": {
     "keywords": ["rice", "तांदूळ", "धान"],
-    "mr": "🌾 तांदळाला भरपूर पाणी आणि सुपीक जमीन आवश्यक असते.",
-    "hi": "🌾 धान की फसल को अधिक पानी और उपजाऊ मिट्टी चाहिए।",
-    "en": "🌾 Rice requires plenty of water and fertile soil."
+    "mr": "🌾 तांदूळ हे खरीप हंगामातील पीक आहे. जून-जुलैमध्ये लागवड करावी. भरपूर पाणी आणि सुपीक जमीन आवश्यक असते.",
+    "hi": "🌾 धान खरीफ मौसम की फसल है। इसकी खेती जून-जुलाई में की जाती है। अधिक पानी और उपजाऊ मिट्टी की आवश्यकता होती है।",
+    "en": "🌾 Rice is a major kharif crop. It is cultivated during June and July. It requires plenty of water and fertile soil."
   },
 
   "cotton": {
     "keywords": ["cotton", "कापूस", "कपास"],
-    "mr": "🌾 कापसासाठी संतुलित खत व्यवस्थापन आणि नियमित पाणी देणे आवश्यक आहे.",
-    "hi": "🌾 कपास के लिए संतुलित उर्वरक और नियमित सिंचाई आवश्यक है।",
-    "en": "🌾 Cotton requires balanced fertilization and regular irrigation."
+    "mr": "🌾 कापूस हे नगदी पीक आहे. जून-जुलैमध्ये पेरणी करावी. संतुलित खत, योग्य सिंचन आणि कीड नियंत्रण आवश्यक आहे.",
+    "hi": "🌾 कपास एक नकदी फसल है। इसकी बुवाई जून-जुलाई में की जाती है। संतुलित उर्वरक और कीट नियंत्रण आवश्यक है।",
+    "en": "🌾 Cotton is a cash crop. It is sown during June-July. Balanced fertilizer, irrigation, and pest control are essential."
+  },
+
+  "soybean": {
+    "keywords": ["soybean", "सोयाबीन"],
+    "mr": "🌾 सोयाबीन खरीप हंगामातील महत्त्वाचे पीक आहे. चांगला निचरा होणारी जमीन आवश्यक असते. वेळेवर पेरणी आणि तण नियंत्रण महत्त्वाचे आहे.",
+    "hi": "🌾 सोयाबीन खरीफ मौसम की महत्वपूर्ण फसल है। अच्छी जल निकासी वाली मिट्टी और समय पर बुवाई आवश्यक है।",
+    "en": "🌾 Soybean is an important kharif crop. It requires well-drained soil, timely sowing, and weed management."
+  },
+
+  "sugarcane": {
+    "keywords": ["sugarcane", "ऊस", "गन्ना"],
+    "mr": "🌾 ऊस हे दीर्घकालीन नगदी पीक आहे. नियमित पाणी, सेंद्रिय खत आणि योग्य व्यवस्थापन आवश्यक आहे.",
+    "hi": "🌾 गन्ना एक दीर्घ अवधि की नकदी फसल है। नियमित सिंचाई और जैविक खाद उपयोगी है।",
+    "en": "🌾 Sugarcane is a long-duration cash crop. It requires regular irrigation, organic manure, and proper management."
+  },
+
+  "maize": {
+    "keywords": ["maize", "corn", "मका", "मकई"],
+    "mr": "🌾 मका खरीप आणि रब्बी दोन्ही हंगामात घेतला जातो. सुपीक जमीन आणि योग्य सिंचन आवश्यक आहे.",
+    "hi": "🌾 मक्का खरीफ और रबी दोनों मौसम में उगाई जाती है। उपजाऊ मिट्टी और सिंचाई आवश्यक है।",
+    "en": "🌾 Maize can be grown in both kharif and rabi seasons. Fertile soil and proper irrigation are required."
+  },
+
+  "onion": {
+    "keywords": ["onion", "कांदा", "प्याज"],
+    "mr": "🌾 कांद्यासाठी चांगला निचरा होणारी जमीन आणि नियमित सिंचन आवश्यक आहे. रोग नियंत्रण वेळेवर करावे.",
+    "hi": "🌾 प्याज के लिए अच्छी जल निकासी वाली मिट्टी और नियमित सिंचाई आवश्यक है।",
+    "en": "🌾 Onion requires well-drained soil, regular irrigation, and timely disease management."
+  },
+
+  "tomato": {
+    "keywords": ["tomato", "टोमॅटो", "टमाटर"],
+    "mr": "🌾 टोमॅटोसाठी सुपीक जमीन, नियमित पाणी आणि रोग-कीड नियंत्रण आवश्यक आहे.",
+    "hi": "🌾 टमाटर के लिए उपजाऊ मिट्टी, नियमित सिंचाई और रोग नियंत्रण आवश्यक है।",
+    "en": "🌾 Tomato requires fertile soil, regular irrigation, and disease management."
+  },
+
+  "chilli": {
+    "keywords": ["chilli", "chili", "मिरची", "मिर्च"],
+    "mr": "🌾 मिरचीसाठी उष्ण हवामान, नियमित पाणी आणि योग्य खत व्यवस्थापन आवश्यक आहे.",
+    "hi": "🌾 मिर्च के लिए गर्म जलवायु, नियमित सिंचाई और संतुलित उर्वरक आवश्यक हैं।",
+    "en": "🌾 Chilli requires a warm climate, regular irrigation, and balanced fertilization."
+  },
+
+  "tur": {
+    "keywords": ["tur", "pigeon pea", "तूर", "अरहर"],
+    "mr": "🌾 तूर हे डाळवर्गीय पीक आहे. कमी पावसातही चांगले उत्पादन देते.",
+    "hi": "🌾 अरहर एक दलहनी फसल है।",
+    "en": "🌾 Pigeon pea is a pulse crop."
+  },
+
+  "soil": {
+    "keywords": ["soil", "माती", "जमीन"],
+    "mr": "🌱 भारतात प्रामुख्याने काळी माती, लाल माती, गाळाची माती, लेटराइट माती, वाळवंटी माती आणि डोंगराळ माती असे प्रकार आढळतात.",
+    "hi": "🌱 भारत में मुख्य रूप से काली मिट्टी, लाल मिट्टी, जलोढ़ मिट्टी, लेटराइट मिट्टी, रेगिस्तानी मिट्टी और पर्वतीय मिट्टी पाई जाती है।",
+    "en": "🌱 The major soil types in India are Black Soil, Red Soil, Alluvial Soil, Laterite Soil, Desert Soil, and Mountain Soil."
+  },
+  "black_soil": {
+    "keywords": ["black soil", "काळी माती", "काली मिट्टी"],
+    "mr": "🌱 काळी माती कापूस, सोयाबीन, ज्वारी आणि तूर लागवडीसाठी उत्तम असते.",
+    "hi": "🌱 काली मिट्टी कपास, सोयाबीन, ज्वार और अरहर के लिए उपयुक्त है।",
+    "en": "🌱 Black soil is best suited for cotton, soybean, sorghum and pigeon pea."
+  },
+  "kharif": {
+    "keywords": ["kharif", "खरीप", "खरीफ"],
+    "mr": "🌾 खरीप हंगाम जून ते ऑक्टोबर असतो. तांदूळ, सोयाबीन, मका, कापूस ही प्रमुख पिके घेतली जातात.",
+    "hi": "🌾 खरीफ मौसम जून से अक्टूबर तक होता है। धान, सोयाबीन, मक्का और कपास उगाई जाती हैं।",
+    "en": "🌾 Kharif season is from June to October. Rice, soybean, maize and cotton are commonly grown."
+  },
+  "rabi": {
+    "keywords": ["rabi", "रब्बी", "रबी"],
+    "mr": "🌾 रब्बी हंगाम ऑक्टोबर ते मार्च असतो. गहू, हरभरा आणि मोहरी ही प्रमुख पिके आहेत.",
+    "hi": "🌾 रबी मौसम अक्टूबर से मार्च तक होता है। गेहूं, चना और सरसों मुख्य फसलें हैं।",
+    "en": "🌾 Rabi season is from October to March. Wheat, gram and mustard are major crops."
+  },
+  "crop_month": {
+    "keywords": ["month", "महिना", "कोणत्या महिन्यात पीक", "कधी पेरणी", "when to sow"],
+    "mr": "📅 जून-जुलै: तांदूळ, सोयाबीन, कापूस, मका. ऑक्टोबर-नोव्हेंबर: गहू, हरभरा, मोहरी.",
+    "hi": "📅 जून-जुलाई: धान, सोयाबीन, कपास, मक्का। अक्टूबर-नवंबर: गेहूं, चना, सरसों।",
+    "en": "📅 June-July: Rice, Soybean, Cotton, Maize. October-November: Wheat, Gram, Mustard."
+  },
+  "irrigation": {
+    "keywords": ["irrigation", "सिंचन", "पाणी", "पानी"],
+    "mr": "💧 ठिबक सिंचन आणि तुषार सिंचन या आधुनिक पद्धतींमुळे पाण्याची बचत होते.",
+    "hi": "💧 ड्रिप और स्प्रिंकलर सिंचाई से पानी की बचत होती है।",
+    "en": "💧 Drip and sprinkler irrigation help save water."
+  },
+  "organic": {
+    "keywords": ["organic", "सेंद्रिय शेती", "जैविक खेती"],
+    "mr": "🌿 सेंद्रिय शेतीमध्ये रासायनिक खतांऐवजी शेणखत, कंपोस्ट आणि जैविक खतांचा वापर केला जातो.",
+    "hi": "🌿 जैविक खेती में रासायनिक उर्वरकों की जगह गोबर, कम्पोस्ट और जैविक खाद का उपयोग किया जाता है।",
+    "en": "🌿 Organic farming uses compost, manure and bio-fertilizers instead of chemical fertilizers."
   }
 }

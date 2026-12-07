@@ -1,27 +1,13 @@
-import json
-
-
-with open("data/knowledge.json", "r", encoding="utf-8") as file:
-    knowledge = json.load(file)
-
+from filters import extract_keywords
+from rule_engine import get_rule_based_response
 
 def get_response(message, language):
 
-    message = message.lower()
+    crop, topic = extract_keywords(message)
 
-    for crop in knowledge.values():
+    response = get_rule_based_response(crop, topic)
 
-        for keyword in crop["keywords"]:
+    if response:
+        return response
 
-            if keyword.lower() in message:
-
-                return crop[language]
-
-    if language == "mr":
-        return "क्षमस्व 🙏, माझ्याकडे या प्रश्नाचे उत्तर सध्या उपलब्ध नाही."
-
-    elif language == "hi":
-        return "क्षमा करें 🙏, मेरे पास इस प्रश्न का उत्तर अभी उपलब्ध नहीं है."
-
-    else:
-        return "Sorry 🙏, I don't have an answer for this question yet."
+    return "क्षमस्व, या प्रश्नाचे उत्तर माझ्या डेटाबेसमध्ये उपलब्ध नाही."
